@@ -2,6 +2,10 @@
 
 Na het werken met next.js en builder.io heb ik besloten om opnieuw te beginnen met nuxt.js en Dato. Dit leek mij makkelijker omdat ik hier alleen het framework moest installeren en alleen de data binnen hoefde te halen met fetch.  
 
+<img width="400" alt="Scherm­afbeelding 2023-11-02 om 20 38 39" src="https://github.com/anoukbruinn/INK-choices-choices-the-tech-stack/assets/112856687/b36625c5-9ffa-465a-94be-dfe1a65248e1">
+<img width="400" alt="Scherm­afbeelding 2023-11-02 om 20 38 51" src="https://github.com/anoukbruinn/INK-choices-choices-the-tech-stack/assets/112856687/3b5bca28-c44b-4332-b68d-b1b9dea453bf">
+
+
 ## Installatie 
 
 ### Nuxt.js 
