@@ -10,7 +10,7 @@ In deze sprint ga ik werken met een nieuw Framework en een nieuw CMS. het Framew
 
 ### Instalatie next.js 
 
-Het installeren van next.js heb ik gedaan in de terminal. Dit heb ik gedaan met de [handleiding](https://nextjs.org/docs/getting-started/installation) die op de website van next.js stond. Dit heb ik zo gedaan:
+Het installeren van next.js heb ik gedaan in de terminal. Dit heb ik gedaan met de [handleiding](https://nextjs.org/docs/getting-started/installation) die op de website van next.js stond. Dit heb ik zo gedaan
 
 ```terminal
  npx create-next-app@latest 
@@ -49,3 +49,4 @@ Hierna liep ik eigenlijk al elke keer gelijk vast. Ik heb dit meerdere keren gep
 
 Ik heb na wat proberen hiermee uitgevonden dat builder.io niet fijn is om mee te werken. 1 van de redenen hiervan is dat je om content toe te kunnen voegen eerst een live link moet kunnen maken, je kunt hier niet met een localhost werken. Daardoor kon ik geef content toevoegen en dit dus ook niet in mijn code inladen. 
 
+Ik ben nu opnieuw begonnen met nuxt.js en Dato
