@@ -27,3 +27,7 @@ Dato hoefde ik niet te installeren in het bestand, dit is een headless CMS. Ik k
 ### conclusie
 
 Ik vind Nuxt.js en Dato veel fijner dan Next.js en Builder.io Ik had wel moeite met het inhalen van Data maar uiteindelijk snap ik wel hoe het moet. Dit moet alleen nog werkend komen.
+
+## Resultaat
+<img width="1669" alt="Scherm­afbeelding 2023-11-03 om 12 17 16" src="https://github.com/anoukbruinn/INK-choices-choices-the-tech-stack/assets/112856687/c343925e-78d1-498c-9131-d3704bf5f8b2">
+
